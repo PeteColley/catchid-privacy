@@ -99,7 +99,7 @@
 <aside class="contact" role="note"><strong>Journal Protection is available in CatchID 1.2.2.</strong> It is optional, and you can continue using the core CatchID journal without signing in.</aside>
 
       <div class="meta">
-        <p><strong>Last updated:</strong> September 18, 2026</p>
+        <p><strong>Last updated:</strong> December 7, 2026</p>
         <p><strong>App:</strong> CatchID</p>
         <p><strong>Package:</strong> com.catchid.app</p>
         <p><strong>Developer/operator:</strong> Pete Colley</p>
@@ -115,10 +115,13 @@
         <p>We may retain a minimal account-blocking record to prevent erased data from being recreated by old account sessions or delayed operations. We review its necessity after 30 days and at least every 90 days thereafter, and remove it when it is no longer needed.</p>
         <p>The 12-month period starts when the request is closed. The first account-block review is 30 days after completed erasure; this is a necessity review, not an automatic deletion date. The block is separate from the completion record and contains no catch details or photos. These operator-record periods do not set the retention periods for separate provider logs, Analytics or Crashlytics records.</p>
         <p>A CatchID deletion request does not delete your Google account, gallery originals or copies held only on your devices. Previously connected devices may still show local catches and pending work; account deletion does not remotely clear them. To remove local CatchID data and queued work, use Android Settings to clear CatchID&apos;s app storage on each device, or uninstall it. These local steps do not delete cloud backups and are not required to submit a cloud-deletion request. Photos and copies in a gallery, email app or share destination must be managed there. Creating another CatchID account is separate; an existing journal is not automatically moved to it.</p>
-        <h3>Delete local data or individual catches</h3><p>Your local journal remains on your device until you remove it or Android removes the app data. Clearing app storage or uninstalling CatchID does not delete an existing protected cloud journal. Deleting a protected catch removes it from the journal and queues deletion of its cloud content and photo; the cloud change requires a successful connection. Minimal deletion markers and change receipts remain to prevent an older device or delayed retry from restoring a deleted catch. These records retain identifiers and revision information rather than the deleted catch details or photo. Account-wide deletion is a separate request.</p><p>The operator cannot remotely erase data held only on your devices. Clearing app storage or uninstalling does not erase the cloud backup.</p>
-        <p>You can delete local CatchID data by:</p>
+        <h3>Delete local data or individual catches</h3><p>Your local journal remains on your device until you remove it or Android removes the app data. Clearing app storage or uninstalling CatchID does not delete an existing protected cloud journal. Deleting a protected catch removes it from the journal and queues deletion of its cloud content and photo; the cloud change requires a successful connection. Minimal deletion markers and change receipts remain to prevent an older device or delayed retry from restoring a deleted catch. These cloud records retain identifiers and revision information rather than the deleted catch details or photo. Account-wide deletion is a separate request.</p><p>The operator cannot remotely erase data held only on your devices. Clearing app storage or uninstalling does not erase the cloud backup.</p>
+        <p>CatchID may keep a recovery copy of full available catch details and photographs in private storage on your device when a change or deletion is waiting to sync, has an uncertain outcome, or conflicts with another device. Removing a catch from the journal may therefore leave a local recovery copy. These copies help prevent silent loss of your catch history; they are not automatically merged, resolved or backed up to the cloud.</p>
+        <p>Safely acknowledged changes can release their temporary copies, but unresolved copies have no automatic expiry. This can also affect deletions made while using CatchID without an account.</p>
+        <p>Signing out or requesting cloud-account deletion does not remotely remove local app data. Android's Clear storage or uninstall removes local app data, including recovery copies, but also removes other local catches and unsynced changes. Contact support before doing so if you need to keep saved information.</p>
+        <p>You can manage catches and local CatchID data by:</p>
         <ul>
-          <li>delete individual catches inside CatchID;</li>
+          <li>remove individual catches from the journal inside CatchID (a local recovery copy may remain);</li>
           <li>clearing CatchID storage through Android Settings;</li>
           <li>uninstalling CatchID to remove app-private local data.</li>
         </ul>
