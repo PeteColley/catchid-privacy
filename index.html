@@ -96,11 +96,11 @@
   <main>
     <article>
       <h1>CatchID Privacy Policy</h1>
-<aside class="contact" role="note"><strong>Journal Protection is available in CatchID 1.2.2.</strong> It is optional, and you can continue using the core CatchID journal without signing in.</aside>
+<aside class="contact" role="note"><strong>Journal Protection is available in CatchID 1.2.22.</strong> It is optional, and you can continue using the core CatchID journal without signing in.</aside>
 
       <div class="meta">
         <p><strong>Original policy effective date:</strong> July 14, 2026</p>
-        <p><strong>Last updated:</strong> December 8, 2026</p>
+        <p><strong>Last updated:</strong> December 9, 2026</p>
         <p><strong>App name:</strong> CatchID</p>
         <p><strong>Package:</strong> com.catchid.app</p>
         <p><strong>Developer/operator:</strong> Pete Colley</p>
@@ -130,7 +130,7 @@
           <li>a generated catch ID;</li>
           <li>the local photo URI used by the app;</li>
           <li>the creation timestamp;</li>
-          <li>location text entered by you;</li>
+          <li>location text entered by you;</li><li>optional selected place identity, geographical context and coordinates, and separate private fishing Spot text, in versions that support these fields;</li>
           <li>bait, lure, or fly text entered by you;</li>
           <li>weight value and weight unit entered by you;</li>
           <li>optional fish length and length unit, in versions that support them;</li>
@@ -140,7 +140,16 @@
           <li>confidence label;</li>
           <li>a local synced flag.</li>
         </ul>
-        <h3>Journal Protection account and backup data</h3><p>When you enable Journal Protection, Google and Firebase process your sign-in information, including your account identifier and the email address supplied by Google. CatchID associates your protected journal with a Firebase user identifier; it does not separately copy a Google display name or profile photograph into the journal. Google and Firebase may process provider profile information as part of sign-in. Firebase stores the catch details you save, including dates, species, locations you enter, bait, methods, weights and identification details, together with identifiers and information needed to process changes. In versions that support them, protected records may also include optional fish length, length unit and personal notes that you save; historical catches need not contain these fields. Catch photos are stored as processed copies. Device-local photo addresses are not included in the journal backup.</p><p>We use this information to authenticate you and back up and restore your journal and photos. Cloud journal records and photos are restricted to the authenticated owner by access rules. They are not a public catch feed. The operator and service providers may access data where necessary to administer the service, provide support, handle deletion requests or meet legal obligations. Transfers use encrypted connections. Backup is not end-to-end encrypted against the service operator.</p>
+        <h3>Journal Protection account and backup data</h3><p>When you enable Journal Protection, Google and Firebase process your sign-in information, including your account identifier and any name or email address supplied by Google. CatchID associates your protected journal with a Firebase user identifier; it does not separately copy a Google display name or profile photograph into the journal. Google and Firebase may process provider profile information as part of sign-in. Firebase stores the catch details you save, including dates, species, locations you enter, bait, methods, weights and identification details, together with identifiers and information needed to process changes. In versions that support them, protected records may also include optional fish length, length unit, personal notes, selected place identity, geographical context and coordinates, and private Spot text that you save; historical catches need not contain these fields. Catch photos are stored as processed copies. Device-local photo addresses are not included in the journal backup.</p><p>We use this information to authenticate you and back up and restore your journal and photos. Cloud journal records and photos are restricted to the authenticated owner by access rules. They are not a public catch feed. The operator and service providers may access data where necessary to administer the service, provide support, handle deletion requests or meet legal obligations. Transfers use encrypted connections. Backup is not end-to-end encrypted against the service operator.</p>
+
+        <h3 id="fishing-location-tools">Optional fishing location tools</h3>
+        <p>You can leave fishing location blank, enter your own location text without choosing a suggestion, and enter a separate private Spot. When you type searchable text in the fishing location field while online, CatchID requests suggestions after a short pause. Saving your own text does not require selecting a suggested place. You can continue recording catches when offline or search is unavailable, and you do not have to use your phone&#39;s location.</p>
+        <p>To provide those suggestions while you type, CatchID sends the search text and any geographical context you include over an encrypted connection to our existing CatchID backend, hosted by Render. The backend sends the information needed for the search to LocationIQ (Unwired Labs). Search results may include a place name, provider identity, geographical context and coordinates. A place coordinate can represent a broad area&#39;s centre; it is not proof of where you caught a fish.</p>
+        <p>If you choose &#39;Use where I am&#39;, CatchID asks for foreground location permission and uses the location supplied by Android for that request. Depending on your permission and device, it can be approximate or precise. The coordinates needed to find nearby geographical context are sent through our backend to LocationIQ. CatchID does not use this feature for background tracking. You can decline permission and continue entering a location manually.</p>
+        <p>Your separate private Spot text, catch notes, catch identifiers and photographs are not sent to LocationIQ. Saved place details, coordinates and private Spot information become part of your journal. Recent choices are held locally. If you enable Journal Protection, these saved journal details are included in your protected cloud records and recovery information, under the existing account, deletion and retention arrangements. Location details are not added to CatchID analytics or advertising targeting.</p>
+        <p>To protect this optional search service, CatchID uses Firebase App Check with Google Play Integrity. This can process app/device integrity information and technical identifiers. Our backend verifies the attestation and stores a digest of its token with daily and rolling quota counters and timestamps; it does not store the token itself, your search text, coordinates or Spot in those counters. The records are overwritten during subsequent successful use. If the service is disabled or unused, the last quota record can remain; there is no automatic deletion timer. Tokens can change, and these counters are not a user profile.</p>
+        <p>CatchID&#39;s application logs for location requests are limited to operational outcomes, durations and result counts. Our providers may process network and usage information under their own terms. LocationIQ&#39;s published policy describes usage statistics, timestamps and IP addresses for service operation and abuse prevention. We do not promise that every provider immediately deletes all request-related information. See <a href="https://locationiq.com/privacy">LocationIQ privacy</a>, <a href="https://locationiq.com/tos">LocationIQ terms</a>, <a href="https://render.com/privacy">Render privacy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+        <p>Our existing journal cloud storage location is separate from location search processing. The current Render service is in Virginia, United States; LocationIQ is operated by Unwired Labs in India and the application uses its EU endpoint. Use of that endpoint is not a promise that all processing or support stays in the UK or EU. These providers and their service partners may process information internationally under their applicable arrangements.</p>
 
         <h3>Sharing and Feedback</h3>
         <p>If you use Android sharing from CatchID, the app creates a share card and opens the Android share sheet. The content is sent only to the app or service you choose. CatchID does not automatically send shared catch cards to the CatchID backend.</p>
@@ -222,7 +231,7 @@
       <section>
         <h2>6. Why Information Is Used</h2>
         <ul>
-          <li>providing fish identification requested by you;</li>
+          <li>providing fish identification requested by you;</li><li>providing optional fishing-location suggestions and user-initiated nearby geographical context, and protecting that service against abuse;</li>
           <li>saving and displaying your personal catch journal locally on your device;</li><li>authenticating you and backing up and restoring your journal and photos when you choose Journal Protection;</li>
           <li>letting you share a catch card or send feedback when you choose to do so;</li>
           <li>maintaining security and reliability;</li>
@@ -238,8 +247,8 @@
       <section>
         <h2>7. Service Providers</h2>
         <h3>Render</h3>
-        <p>Render hosts the CatchID backend in Virginia, US East. The backend receives identification requests, calls OpenAI, returns identification results, and writes privacy-safe operational logs. The Render workspace plan is Hobby, the service instance is Free, dashboard logs are retained for 7 days, and no external Render log or metrics streams are configured.</p>
-        <h3>OpenAI</h3>
+        <p>Render hosts the CatchID backend in Virginia, US East. The backend receives identification requests, calls OpenAI, returns identification results, and provides the optional location tools described above through LocationIQ. It writes privacy-safe operational logs. Dashboard logs are retained for 7 days, and no external Render log or metrics streams are configured.</p>
+        <h3>LocationIQ (Unwired Labs)</h3><p>LocationIQ processes search text, geographical context and requested foreground coordinates to provide optional place suggestions. Private Spot text, catch notes, catch identifiers and photos are not sent to LocationIQ. Provider handling, retention and international processing are described in <a href="#fishing-location-tools">Optional fishing location tools</a>.</p><h3>OpenAI</h3>
         <p>The CatchID backend uses the OpenAI API to process identification images and request content on behalf of CatchID. The OpenAI API key is kept on the backend and is not included in the Android app. OpenAI model-feedback sharing, evaluation/fine-tuning sharing, and API input/output sharing are disabled for CatchID. CatchID explicitly sends <code>store: false</code> on OpenAI Responses API requests and does not claim Zero Data Retention. Standard abuse-monitoring records may still remain for up to 30 days, subject to legal and security exceptions.</p>
         <h3>Firebase / Google</h3>
         <p>CatchID uses Firebase Authentication for optional Google sign-in, Cloud Firestore for protected journal records, and Cloud Storage for catch-photo backup and restore. CatchID also uses Firebase Analytics and Firebase Crashlytics for bounded analytics and diagnostics. Firebase processes the account, backup and SDK information needed to provide these services.</p>
@@ -289,7 +298,7 @@
       <section>
         <h2>11. Data Sharing</h2>
         <p>CatchID does not sell your private catch or journal content.</p>
-        <p>CatchID provides information to service providers needed to operate the app, process identification requests, provide optional journal backup, maintain reliability, prevent abuse, and meet legal obligations.</p>
+        <p>CatchID provides information to service providers needed to operate the app, process identification requests, provide optional journal backup and fishing-location suggestions, maintain reliability, prevent abuse, and meet legal obligations.</p>
         <p>When advertising is enabled, Google receives and processes the SDK and advertising-related information described in <a href="#android-advertising">section 4b</a> for its supported advertising, analytics, fraud-prevention, security and related purposes, subject to applicable choices and settings. Standard ad requests still involve this data sharing even though CatchID does not deliberately attach private catch or journal fields to them.</p>
         <p>If you accept optional website analytics, website usage information is also shared with Google to provide the analytics described in <a href="#website-analytics">section 4a</a>. CatchID uses this information to understand website usage and acquisition, not for advertising or ad personalisation.</p>
       </section>
